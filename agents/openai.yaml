@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vehicle 3D Modeling Rendering"
+  short_description: "Build an offline, interactive 3D vehicle viewer"
+  default_prompt: "Use $vehicle-3d-modeling-rendering to build an interactive vehicle HTML from my 15-second video, four directional photos, and vehicle details."
